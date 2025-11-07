@@ -1,0 +1,78 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+    "features": {
+        "edit_prediction_provider": "zed"
+    },
+    "icon_theme": "Catppuccin Mocha",
+    /* Duplicated key auto-commented: "agent": {
+        "default_model": {
+            "provider": "copilot_chat",
+            "model": "gpt-4o"
+        },
+        "version": "2"
+    }, */
+    "edit_predictions": {
+        "mode": "subtle",
+        "disabled_globs": [
+            "**/.env*",
+            "**/*.pem",
+            "**/*.key",
+            "**/*.cert",
+            "**/*.crt",
+            "**/secrets.yml",
+            "fibonacci.py"
+        ]
+    },
+    "languages": {
+        "Python": {
+            "show_edit_predictions": false
+        }
+    },
+    "auto_update": true,
+    "tab_size": 4,
+    "theme": "GitHub Copilot Theme - Dark",
+    "vim_mode": true,
+    "ui_font_size": 16,
+    "buffer_font_size": 16,
+    "buffer_font_family": "JetBrains Mono", // Zed Plex Mono
+    "buffer_font_fallbacks": ["MesloLGS NF"], // This fixes terminal font
+    "buffer_font_features": {
+        "cv01": 7
+    },
+
+    "terminal": {
+        "font_family": "JetBrains Mono",
+        "font_size": 14
+    },
+
+    "indent_guides": {
+        "enabled": true,
+        "line_width": 1,
+        "active_line_width": 3,
+        "coloring": "indent_aware",
+        "background_coloring": "disabled"
+    },
+    "show_completions_on_input": true,
+    "relative_line_numbers": true,
+    // Use Copilot Chat AI as default
+    "agent": {
+        "default_profile": "ask",
+        "inline_assistant_model": {
+            "provider": "copilot_chat",
+            "model": "gpt-5"
+        },
+        "play_sound_when_agent_done": true,
+        "default_model": {
+            "provider": "copilot_chat",
+            "model": "gpt-5"
+        }
+    },
+    "soft_wrap": "editor_width"
+}
