@@ -1,0 +1,15 @@
+[
+    // Setting k-j to escape into Normal Mode
+    {
+        "context": "vim_mode == insert",
+        "bindings": {
+            "k j": ["vim::NormalBefore", "vim::Right"]
+        }
+    },
+    {
+        "context": "Editor",
+        "bindings": {
+            "ctrl-c": "editor::ShowCompletions"
+        }
+    }
+]
